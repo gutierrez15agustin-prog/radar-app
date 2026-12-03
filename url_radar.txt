@@ -1,1 +1,1 @@
-https://setup-accommodate-spectacular-goal.trycloudflare.com
+https://api.trycloudflare.com
