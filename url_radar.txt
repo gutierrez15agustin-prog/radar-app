@@ -1,1 +1,1 @@
-https://dictionary-driven-discovery-sun.trycloudflare.com
+https://api.trycloudflare.com
