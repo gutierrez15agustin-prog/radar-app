@@ -1,1 +1,1 @@
-https://honey-canal-driver-zip.trycloudflare.com
+https://api.trycloudflare.com
