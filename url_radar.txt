@@ -1,1 +1,1 @@
-https://tent-inf-seo-keith.trycloudflare.com
+https://api.trycloudflare.com
