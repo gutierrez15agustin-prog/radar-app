@@ -1,1 +1,1 @@
-https://opportunity-pediatric-despite-guest.trycloudflare.com
+https://api.trycloudflare.com
